@@ -1,0 +1,430 @@
+/* General Body and Container Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #1e1e2f; /* dark muted background */
+  color: #e0e0e0; /* light text */
+  position: relative;
+}
+
+.app-container {
+  width: 100%;
+  margin: 0;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #4db6ac;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+  color: #f5f5f5;
+}
+
+button:hover {
+  background-color: #3a3a52;
+}
+
+/* Navigation Bar */
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  padding: 1rem 2rem;
+  margin-bottom: 2rem;
+  background-color: #2a2a3d;
+  border-radius: 12px;
+  margin: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+}
+
+/* Navigation Links and Separator */
+.nav-bar a {
+  text-decoration: none;
+  color: #e0e0e0;
+  font-weight: 700;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.nav-bar a:hover {
+  background-color: #3a3a52;
+}
+
+.nav-bar span {
+  color: #888;
+}
+
+/* Logout Button */
+.logout-btn {
+  margin-left: auto;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  background-color: #d9534f;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #c9302c;
+  transform: translateY(-1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  
+  .nav-bar a {
+    text-align: center;
+  }
+  
+  .logout-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+/* ---------------------- Login Card */
+.login-card {
+  background-color: #2a2a3d;
+  padding: 45px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  width: 400px;
+  box-sizing: border-box;
+  margin: 70px auto;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #e0e0e0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #1e1e2f;
+  color: #f5f5f5;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #4db6ac; /* teal accent */
+  box-shadow: 0 0 0 3px rgba(77, 182, 172, 0.25);
+}
+
+.login-button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4db6ac; /* teal */
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.login-button:hover {
+  background-color: #399187;
+}
+
+.error-message {
+  text-align: center;
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+/* ---------------------- Component Containers */
+.customer-container,
+.dashboard-container,
+.deal-container,
+.report-container,
+.user-container,
+.lead-container,
+.ticket-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #2a2a3d;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Headers */
+.cust-header,
+.dash-header,
+.deal-header,
+.report-header,
+.user-header,
+.lead-header,
+.ticket-header {
+  text-align: center;
+  color: #4db6ac; /* teal accent */
+  font-size: 2.2em;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+/* Form Inputs */
+.cust-input,
+.deal-form input,
+.deal-form select,
+.user-form input,
+.user-form select,
+.lead-form input,
+.lead-form select,
+.ticket-form input,
+.ticket-form select {
+  margin: 20px 10px;
+  padding: 12px 15px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-size: 1em;
+  background-color: #1e1e2f;
+  color: #f5f5f5;
+  transition: all 0.3s ease;
+}
+
+.cust-input:focus,
+.deal-form input:focus,
+.deal-form select:focus,
+.user-form input:focus,
+.user-form select:focus,
+.lead-form input:focus,
+.lead-form select:focus,
+.ticket-form input:focus,
+.ticket-form select:focus {
+  outline: none;
+  border-color: #4db6ac;
+  box-shadow: 0 0 0 3px rgba(77, 182, 172, 0.25);
+}
+
+/* Buttons */
+.cust-btn,
+.deal-btn,
+.user-btn,
+.lead-btn,
+.ticket-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4db6ac;
+  color: white;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin: 10px;
+}
+
+.cust-btn:hover,
+.deal-btn:hover,
+.user-btn:hover,
+.lead-btn:hover,
+.ticket-btn:hover {
+  background-color: #399187;
+  transform: translateY(-2px);
+}
+
+.cust-btn:active,
+.deal-btn:active,
+.user-btn:active,
+.lead-btn:active,
+.ticket-btn:active {
+  transform: translateY(0);
+}
+
+.cust-btn:nth-of-type(2),
+.deal-btn:nth-of-type(2),
+.user-btn:nth-of-type(2),
+.lead-btn:nth-of-type(2),
+.ticket-btn:nth-of-type(2) {
+  background-color: #6c757d;
+}
+
+.cust-btn:nth-of-type(2):hover,
+.deal-btn:nth-of-type(2):hover,
+.user-btn:nth-of-type(2):hover,
+.lead-btn:nth-of-type(2):hover,
+.ticket-btn:nth-of-type(2):hover {
+  background-color: #5a6268;
+}
+
+/* Tables */
+.cust-table,
+.dash-table,
+.deal-table,
+.user-table,
+.lead-table,
+.ticket-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.cust-table thead tr,
+.dash-table thead tr,
+.deal-table thead tr,
+.user-table thead tr,
+.lead-table thead tr,
+.ticket-table thead tr {
+  background-color: #3a3a52;
+  color: #e0e0e0;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.cust-table th, .cust-table td,
+.dash-table th, .dash-table td,
+.deal-table th, .deal-table td,
+.user-table th, .user-table td,
+.lead-table th, .lead-table td,
+.ticket-table th, .ticket-table td {
+  padding: 15px;
+  text-align: left;
+}
+
+.cust-table tbody tr,
+.dash-table tbody tr,
+.deal-table tbody tr,
+.user-table tbody tr,
+.lead-table tbody tr,
+.ticket-table tbody tr {
+  background-color: #1e1e2f;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cust-table tbody tr:hover,
+.dash-table tbody tr:hover,
+.deal-table tbody tr:hover,
+.user-table tbody tr:hover,
+.lead-table tbody tr:hover,
+.ticket-table tbody tr:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.cust-table td .cust-btn,
+.deal-table td .deal-btn,
+.user-table td .user-btn,
+.lead-table td .lead-btn,
+.ticket-table td .ticket-btn {
+  padding: 8px 12px;
+  font-size: 0.9em;
+  margin-right: 5px;
+}
+
+.cust-table td .cust-btn:nth-of-type(2),
+.deal-table td .deal-btn:nth-of-type(2),
+.user-table td .user-btn:nth-of-type(2),
+.lead-table td .lead-btn:nth-of-type(2),
+.ticket-table td .ticket-btn:nth-of-type(2) {
+  background-color: #d9534f;
+}
+
+.cust-table td .cust-btn:nth-of-type(2):hover,
+.deal-table td .deal-btn:nth-of-type(2):hover,
+.user-table td .user-btn:nth-of-type(2):hover,
+.lead-table td .lead-btn:nth-of-type(2):hover,
+.ticket-table td .ticket-btn:nth-of-type(2):hover {
+  background-color: #c9302c;
+}
+
+
+.report-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #2a2a3d;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.report-header {
+  text-align: center;
+  color: #4db6ac; /* teal accent */
+  font-size: 2em;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+/* Layout for content */
+.report-content {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+/* Left side details */
+.report-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 1.1em;
+  justify-content: center;
+  height: 300px;
+}
+
+.report-details strong {
+  color: #f5f5f5;
+}
+
+/* Right side chart */
+.report-chart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .report-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .report-details {
+    text-align: center;
+  }
+}
+
